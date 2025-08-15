@@ -1,0 +1,648 @@
+<html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>人从众全过程工程咨询工作室</title>
+  <!-- 引入外部资源 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  
+  <!-- Tailwind 配置 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1E50BC', // 主色调：深蓝色
+            secondary: '#3B82F6', // 辅助色：蓝色
+            accent: '#0EA5E9', // 强调色：亮蓝色
+            neutral: '#64748B', // 中性色：灰色
+            light: '#F1F5F9', // 浅色背景
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  
+  <!-- 自定义样式 -->
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .text-shadow {
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+      .card-hover {
+        transition: all 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-5px);
+      }
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-white">
+  <!-- 导航栏 -->
+  <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-white/95 shadow-md">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <a href="#" class="flex items-center space-x-2">
+        <i class="fa fa-building-o text-primary text-2xl"></i>
+        <span class="text-xl font-bold text-primary">人从众全过程工程咨询工作室</span>
+      </a>
+      
+      <!-- 桌面导航 -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#company" class="font-medium hover:text-primary transition-colors">公司介绍</a>
+        <a href="#cases" class="font-medium hover:text-primary transition-colors">案例介绍</a>
+        <a href="#team" class="font-medium hover:text-primary transition-colors">团队成员</a>
+        <a href="#contact" class="font-medium hover:text-primary transition-colors">联系方式</a>
+        <a href="#service" class="font-medium hover:text-primary transition-colors">可研代工</a>
+      </nav>
+      
+      <!-- 移动端菜单按钮 -->
+      <button id="menuBtn" class="md:hidden text-gray-700 focus:outline-none">
+        <i class="fa fa-bars text-xl"></i>
+      </button>
+    </div>
+    
+    <!-- 移动端导航菜单 -->
+    <div id="mobileMenu" class="md:hidden hidden bg-white border-t">
+      <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
+        <a href="#company" class="py-2 hover:text-primary transition-colors">公司介绍</a>
+        <a href="#cases" class="py-2 hover:text-primary transition-colors">案例介绍</a>
+        <a href="#team" class="py-2 hover:text-primary transition-colors">团队成员</a>
+        <a href="#contact" class="py-2 hover:text-primary transition-colors">联系方式</a>
+        <a href="#service" class="py-2 hover:text-primary transition-colors">可研代工</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 首页横幅 -->
+  <section class="pt-24 md:pt-0 bg-gradient-to-r from-primary to-secondary text-white">
+    <div class="container mx-auto px-4 py-16 md:py-24 lg:py-32">
+      <div class="max-w-3xl">
+        <h1 class="text-3xl md:text-5xl font-bold mb-6 text-shadow">人从众全过程工程咨询工作室</h1>
+        <p class="text-lg md:text-xl mb-8 opacity-90">深耕20年工程咨询经验，提供专业全过程工程咨询服务</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="bg-white text-primary px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-all shadow-lg">
+            联系我们
+          </a>
+          <a href="#service" class="bg-transparent border-2 border-white px-6 py-3 rounded-md font-medium hover:bg-white/10 transition-all">
+            了解服务
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. 公司介绍（加盟协议书） -->
+  <section id="company" class="py-16 bg-light">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">公司介绍</h2>
+        <div class="w-20 h-1 bg-primary mx-auto"></div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 max-w-4xl mx-auto">
+        <div class="mb-6">
+          <h3 class="text-xl font-semibold mb-4 text-primary">关于我们</h3>
+          <p class="mb-4">人从众全过程工程咨询工作室拥有20年深耕工程咨询领域的丰富经验，专注于为各类工程项目提供全方位、全过程的专业咨询服务。我们凭借深厚的行业知识、专业的技术团队和严谨的工作态度，已成功为众多客户提供了高质量的工程咨询服务，赢得了广泛好评。</p>
+          <p>我们的服务涵盖项目前期策划、可行性研究、规划设计、造价咨询、项目管理等全过程工程咨询领域，致力于为客户提供高效、专业、全面的解决方案。</p>
+        </div>
+        
+        <div class="mb-6">
+          <h3 class="text-xl font-semibold mb-4 text-primary">加盟协议书</h3>
+          <div class="space-y-6">
+            <div>
+              <h4 class="font-semibold text-lg mb-2">1、股东身份与出资</h4>
+              <ul class="list-disc pl-5 space-y-2 text-neutral">
+                <li>加入即成为公司股东，持股1%，实缴出资1万元（用于个人社保公积金）</li>
+                <li>公司统一缴纳社保公积金，从1万元出资中列支，不足部分需自行补缴</li>
+              </ul>
+            </div>
+            
+            <div>
+              <h4 class="font-semibold text-lg mb-2">2、收入结构</h4>
+              <ul class="list-disc pl-5 space-y-2 text-neutral">
+                <li>项目收入分三部分：50%归项目引入人，30%归交付团队（可同时申领，需报备），20%作为公司管理费</li>
+                <li>利润分配：扣除运营成本后，结余利润归发起人；亏损由发起人承担，个人无需追加出资</li>
+              </ul>
+            </div>
+            
+            <div>
+              <h4 class="font-semibold text-lg mb-2">3、股权管理</h4>
+              <ul class="list-disc pl-5 space-y-2 text-neutral">
+                <li>退出机制：可转让股权（原价由发起人受让）或注销退出（退还出资余额），均不收费，社保余额多退少补</li>
+                <li>新股东加入需经发起人同意，缴1万元即可持股1%</li>
+              </ul>
+            </div>
+            
+            <div>
+              <h4 class="font-semibold text-lg mb-2">4、权利与管理</h4>
+              <ul class="list-disc pl-5 space-y-2 text-neutral">
+                <li>享有分红权、知情权，不参与日常决策（由发起人主导）</li>
+                <li>管理费优先覆盖房租、资质费等，结余归发起人</li>
+              </ul>
+            </div>
+            
+            <p class="mt-4 p-4 bg-light rounded-md">简单说，您加入后既是股东也是业务参与者，按项目贡献拿50%-80%的包干费，1万元出资搞定社保，盈利有分红、亏损不担责，退出灵活无额外成本。</p>
+          </div>
+        </div>
+        
+        <div class="text-center">
+          <a href="#contact" class="inline-block bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-primary/90 transition-all shadow">
+            咨询加盟详情 <i class="fa fa-arrow-right ml-2"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 案例介绍 -->
+  <section id="cases" class="py-16">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">案例介绍</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-neutral max-w-2xl mx-auto">我们积累了众多行业成功案例，以下是部分代表性项目展示</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- 案例1 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+          <img src="https://picsum.photos/seed/case1/600/400" alt="通用机场及低空文旅基础设施项目案例图片" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">通用机场及低空文旅基础设施项目</h3>
+            <p class="text-neutral mb-4">提供项目建议书编制服务，涉及通用机场建设及低空文旅产业规划，打造综合性航空文旅项目。</p>
+            <a href="#" class="text-primary font-medium hover:underline flex items-center">
+              查看详情 <i class="fa fa-angle-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- 案例2 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+          <img src="https://picsum.photos/seed/case2/600/400" alt="区域十五五规划编制项目案例图片" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">区域十五五规划编制</h3>
+            <p class="text-neutral mb-4">为地方政府提供五年规划编制服务，涵盖经济社会发展、基础设施建设、产业布局等多方面内容。</p>
+            <a href="#" class="text-primary font-medium hover:underline flex items-center">
+              查看详情 <i class="fa fa-angle-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- 案例3 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+          <img src="https://picsum.photos/seed/case3/600/400" alt="区域十五五项目谋划案例图片" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">区域十五五项目谋划</h3>
+            <p class="text-neutral mb-4">为地方政府谋划未来五年重点建设项目，包括基础设施、产业发展、民生工程等多个领域。</p>
+            <a href="#" class="text-primary font-medium hover:underline flex items-center">
+              查看详情 <i class="fa fa-angle-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- 案例4 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+          <img src="https://picsum.photos/seed/case4/600/400" alt="高速公路工程可行性方案案例图片" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">高速公路工程可行性方案深化研究</h3>
+            <p class="text-neutral mb-4">提供高速公路项目可行性研究深化服务，包括路线规划、经济评价、环境影响等方面分析。</p>
+            <a href="#" class="text-primary font-medium hover:underline flex items-center">
+              查看详情 <i class="fa fa-angle-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- 案例5 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+          <img src="https://picsum.photos/seed/case5/600/400" alt="桥梁工程社会稳定性风险分析案例图片" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">桥梁工程社会稳定性风险分析</h3>
+            <p class="text-neutral mb-4">针对大型桥梁建设项目开展社会稳定性风险评估，识别潜在风险并提出应对措施。</p>
+            <a href="#" class="text-primary font-medium hover:underline flex items-center">
+              查看详情 <i class="fa fa-angle-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- 案例6 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+          <img src="https://picsum.photos/seed/case6/600/400" alt="消防救援专项债券项目案例图片" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">消防救援专项债券项目</h3>
+            <p class="text-neutral mb-4">为消防救援领域专项债券项目提供咨询服务，包括项目立项、可行性研究及事前绩效评价等。</p>
+            <a href="#" class="text-primary font-medium hover:underline flex items-center">
+              查看详情 <i class="fa fa-angle-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-10">
+        <a href="#contact" class="inline-block border-2 border-primary text-primary px-6 py-3 rounded-md font-medium hover:bg-primary hover:text-white transition-all">
+          查看更多案例
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 团队成员介绍 -->
+  <section id="team" class="py-16 bg-light">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">团队成员介绍</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-neutral max-w-2xl mx-auto">专业的团队是我们提供优质服务的核心保障</p>
+      </div>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+        <!-- 团队成员1 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden text-center card-hover">
+          <img src="https://picsum.photos/seed/team1/300/300" alt="伍翱翔" class="w-full h-64 object-cover object-center">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-1">伍翱翔</h3>
+            <p class="text-primary mb-3">注册咨询工程师</p>
+            <p class="text-neutral text-sm">注册咨询工程师（投资）<br>
+            注册建造师（建筑、市政、水利）<br>
+            注册价格鉴证师</p>
+            <div class="flex justify-center space-x-4 mt-4">
+              <a href="mailto:hhy05254387@163.com" class="text-neutral hover:text-primary transition-colors"><i class="fa fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 团队成员2 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden text-center card-hover">
+          <img src="https://picsum.photos/seed/team2/300/300" alt="戴建标" class="w-full h-64 object-cover object-center">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-1">戴建标</h3>
+            <p class="text-primary mb-3">正高级工程师</p>
+            <p class="text-neutral text-sm">正高级工程师（工程管理）<br>
+            正高级经济师（建筑经济）<br>
+            一级造价师、注册咨询师<br>
+            多家协会专家委员</p>
+            <div class="flex justify-center space-x-4 mt-4">
+              <a href="mailto:hhy05254387@163.com" class="text-neutral hover:text-primary transition-colors"><i class="fa fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 团队成员3 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden text-center card-hover">
+          <img src="https://picsum.photos/seed/team3/300/300" alt="刘利明" class="w-full h-64 object-cover object-center">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-1">刘利明</h3>
+            <p class="text-primary mb-3">造价师</p>
+            <p class="text-neutral text-sm">造价师<br>
+            经济师<br>
+            咨询师</p>
+            <div class="flex justify-center space-x-4 mt-4">
+              <a href="mailto:hhy05254387@163.com" class="text-neutral hover:text-primary transition-colors"><i class="fa fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 团队成员4 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden text-center card-hover">
+          <img src="https://picsum.photos/seed/team4/300/300" alt="黄海源" class="w-full h-64 object-cover object-center">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-1">黄海源</h3>
+            <p class="text-primary mb-3">工程咨询师</p>
+            <p class="text-neutral text-sm">工程咨询师<br>
+            专注于项目前期策划<br>
+            可行性研究领域</p>
+            <div class="flex justify-center space-x-4 mt-4">
+              <a href="mailto:hhy05254387@163.com" class="text-neutral hover:text-primary transition-colors"><i class="fa fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 团队成员5 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden text-center card-hover">
+          <img src="https://picsum.photos/seed/team5/300/300" alt="袁泽宁" class="w-full h-64 object-cover object-center">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-1">袁泽宁</h3>
+            <p class="text-primary mb-3">工程咨询师</p>
+            <p class="text-neutral text-sm">工程咨询师<br>
+            擅长项目评估与分析<br>
+            具有丰富实践经验</p>
+            <div class="flex justify-center space-x-4 mt-4">
+              <a href="mailto:hhy05254387@163.com" class="text-neutral hover:text-primary transition-colors"><i class="fa fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 联系方式 -->
+  <section id="contact" class="py-16">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">联系方式</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-neutral max-w-2xl mx-auto">欢迎随时联系我们，我们将竭诚为您提供服务</p>
+      </div>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-6xl mx-auto">
+        <div>
+          <form class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+            <h3 class="text-xl font-semibold mb-6 text-primary">发送消息</h3>
+            <div class="mb-4">
+              <label for="name" class="block text-sm font-medium mb-2">姓名</label>
+              <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的姓名">
+            </div>
+            <div class="mb-4">
+              <label for="email" class="block text-sm font-medium mb-2">邮箱</label>
+              <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的邮箱">
+            </div>
+            <div class="mb-4">
+              <label for="subject" class="block text-sm font-medium mb-2">主题</label>
+              <select id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                <option value="">请选择咨询主题</option>
+                <option value="join">加盟咨询</option>
+                <option value="service">服务咨询</option>
+                <option value="case">案例了解</option>
+                <option value="other">其他问题</option>
+              </select>
+            </div>
+            <div class="mb-6">
+              <label for="message" class="block text-sm font-medium mb-2">留言内容</label>
+              <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="请输入您的留言内容"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-primary/90 transition-all shadow">
+              发送留言
+            </button>
+          </form>
+        </div>
+        
+        <div class="flex flex-col justify-center">
+          <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 mb-8">
+            <h3 class="text-xl font-semibold mb-6 text-primary">联系信息</h3>
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div class="bg-light p-3 rounded-full mr-4">
+                  <i class="fa fa-envelope text-primary"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium mb-1">电子邮箱</h4>
+                  <p class="text-neutral">hhy05254387@163.com</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="bg-light p-3 rounded-full mr-4">
+                  <i class="fa fa-clock-o text-primary"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium mb-1">工作时间</h4>
+                  <p class="text-neutral">周一至周五: 9:00 - 18:00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+            <h3 class="text-xl font-semibold mb-6 text-primary">关注我们</h3>
+            <div class="flex space-x-4">
+              <a href="#" class="bg-light w-12 h-12 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+                <i class="fa fa-weixin"></i>
+              </a>
+              <a href="#" class="bg-light w-12 h-12 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+                <i class="fa fa-weibo"></i>
+              </a>
+              <a href="#" class="bg-light w-12 h-12 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+                <i class="fa fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 可研代工业务介绍 -->
+  <section id="service" class="py-16 bg-light">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">可研代工业务介绍</h2>
+        <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-neutral max-w-2xl mx-auto">专业的可行性研究报告代工服务，为您的项目决策提供科学依据</p>
+      </div>
+      
+      <div class="max-w-4xl mx-auto bg-white rounded-lg shadow-lg overflow-hidden">
+        <div class="md:flex">
+          <div class="md:w-1/2">
+            <img src="https://picsum.photos/seed/service/600/800" alt="可研代工业务" class="h-full w-full object-cover">
+          </div>
+          <div class="md:w-1/2 p-6 md:p-8">
+            <h3 class="text-2xl font-semibold mb-4 text-primary">我们的可研代工服务</h3>
+            <p class="mb-6">可行性研究报告是项目投资决策的重要依据，我们拥有专业的研究团队，为各类项目提供高质量的可研报告代工服务，凭借20年的行业经验，确保报告的专业性和实用性。</p>
+            
+            <div class="space-y-4 mb-8">
+              <div class="flex items-start">
+                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                <p>项目可行性分析与评估</p>
+              </div>
+              <div class="flex items-start">
+                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                <p>市场调研与前景预测</p>
+              </div>
+              <div class="flex items-start">
+                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                <p>技术可行性分析</p>
+              </div>
+              <div class="flex items-start">
+                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                <p>财务效益分析与风险评估</p>
+              </div>
+              <div class="flex items-start">
+                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                <p>政策法规符合性分析</p>
+              </div>
+            </div>
+            
+            <a href="#contact" class="inline-block bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-primary/90 transition-all shadow">
+              咨询服务详情
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
+        <div class="bg-white rounded-lg shadow-md p-6 text-center">
+          <div class="w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fa fa-line-chart text-primary text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">专业团队</h3>
+          <p class="text-neutral">拥有多年行业经验的分析师团队，熟悉各领域项目特点</p>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md p-6 text-center">
+          <div class="w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fa fa-file-text-o text-primary text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">规范流程</h3>
+          <p class="text-neutral">标准化的服务流程，确保报告质量与交付效率</p>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow-md p-6 text-center">
+          <div class="w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fa fa-shield text-primary text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">数据保密</h3>
+          <p class="text-neutral">严格的保密协议，保障客户商业信息安全</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <h3 class="text-lg font-semibold mb-4">关于我们</h3>
+          <p class="text-gray-400 text-sm">人从众全过程工程咨询工作室拥有20年工程咨询经验，提供专业全过程工程咨询服务，为各类工程项目提供全方位支持。</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">快速链接</h3>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#company" class="hover:text-white transition-colors">公司介绍</a></li>
+            <li><a href="#cases" class="hover:text-white transition-colors">案例介绍</a></li>
+            <li><a href="#team" class="hover:text-white transition-colors">团队成员</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">联系方式</a></li>
+            <li><a href="#service" class="hover:text-white transition-colors">可研代工</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">联系我们</h3>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li class="flex items-center"><i class="fa fa-envelope mr-2"></i> hhy05254387@163.com</li>
+            <li class="flex items-center"><i class="fa fa-clock-o mr-2"></i> 周一至周五: 9:00 - 18:00</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">关注我们</h3>
+          <div class="flex space-x-4">
+            <a href="#" class="bg-gray-700 w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary transition-all">
+              <i class="fa fa-weixin"></i>
+            </a>
+            <a href="#" class="bg-gray-700 w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary transition-all">
+              <i class="fa fa-weibo"></i>
+            </a>
+            <a href="#" class="bg-gray-700 w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary transition-all">
+              <i class="fa fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-700 pt-8 text-center text-gray-500 text-sm">
+        <p>© 2023 人从众全过程工程咨询工作室 版权所有</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 返回顶部按钮 -->
+  <button id="backToTop" class="fixed bottom-6 right-6 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all z-50">
+    <i class="fa fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript -->
+  <script>
+    // 移动端菜单切换
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const icon = menuBtn.querySelector('i');
+      if (mobileMenu.classList.contains('hidden')) {
+        icon.classList.remove('fa-times');
+        icon.classList.add('fa-bars');
+      } else {
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-times');
+      }
+    });
+    
+    // 导航栏滚动效果
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100) {
+        navbar.classList.add('py-2', 'shadow-lg');
+        navbar.classList.remove('py-3', 'shadow-md');
+      } else {
+        navbar.classList.add('py-3', 'shadow-md');
+        navbar.classList.remove('py-2', 'shadow-lg');
+      }
+    });
+    
+    // 返回顶部按钮
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 500) {
+        backToTopBtn.classList.remove('opacity-0', 'invisible');
+        backToTopBtn.classList.add('opacity-100', 'visible');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'invisible');
+        backToTopBtn.classList.remove('opacity-100', 'visible');
+      }
+    });
+    
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+    
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        // 关闭移动端菜单
+        if (!mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          const icon = menuBtn.querySelector('i');
+          icon.classList.remove('fa-times');
+          icon.classList.add('fa-bars');
+        }
+        
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          const navbarHeight = navbar.offsetHeight;
+          const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+          
+          window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    
+    // 表单提交处理
+    const form = document.querySelector('form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // 这里可以添加表单验证和提交逻辑
+      alert('留言已发送，我们将尽快与您联系！');
+      form.reset();
+    });
+  </script>
+
+
+</body></html>
